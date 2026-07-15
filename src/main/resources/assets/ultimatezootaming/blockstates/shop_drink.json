@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultimatezootaming:block/shop_drink"
+    },
+    "facing=south": {
+      "model": "ultimatezootaming:block/shop_drink",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultimatezootaming:block/shop_drink",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "ultimatezootaming:block/shop_drink",
+      "y": 90
+    }
+  }
+}
